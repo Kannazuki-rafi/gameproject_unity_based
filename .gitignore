@@ -1,0 +1,23 @@
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Captures/
+MemoryCaptures/
+Logs/
+UserSettings/
+
+# File buatan Visual Studio / VS Code
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# File OS
+.DS_Store
+Thumbs.db
